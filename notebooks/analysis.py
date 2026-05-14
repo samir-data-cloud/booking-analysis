@@ -100,11 +100,23 @@ print(f"""
 """)
 
 print(f"""
-[INSIGHT 2] 🔴 EFFONDREMENT DES REVENUS FUTURS — URGENT
+[INSIGHT 2] 🌍 CHOC GÉOPOLITIQUE EXTERNE — CONFLIT IRAN 2025-2026
   Nuits confirmées futures : {total_future_nights} vs {total_future_nights_ly} l'an dernier ({(total_future_nights-total_future_nights_ly)/total_future_nights_ly*100:.0f}%)
   Revenue futur : AED {total_future_revenue:,} vs AED {total_future_rev_ly:,} ({(total_future_revenue-total_future_rev_ly)/total_future_rev_ly*100:.0f}%)
-  Avr-Mai 2026 : 0 réservation (vs 41 l'an dernier)
-  ACTION : Promotions immédiates + vérifier la visibilité du listing
+
+  CAUSE : Le conflit géopolitique régional (Iran, 2025-2026) a réduit drastiquement
+  le tourisme international aux Émirats. Ce facteur est EXTERNE et NON CONTRÔLABLE.
+  Il affecte l'ensemble du marché hôtelier de la région, pas uniquement ce bien.
+
+  DISTINCTION CLEF :
+  ✗ Ce n'est PAS un problème de listing, de prix ou de visibilité
+  ✓ C'est un choc de demande externe qui nécessite un pivot de stratégie
+
+  ADAPTATION STRATÉGIQUE RECOMMANDÉE :
+  → Cibler les résidents locaux et expatriés (non affectés par le tourisme international)
+  → Proposer des baux mensuels / séjours longue durée (> 30 jours) moins exposés au choc
+  → Activer les canaux de location meublée longue durée (Bayut, Dubizzle)
+  → Surveiller la reprise du tourisme régional pour réactiver les offres courte durée
 """)
 
 print(f"""
